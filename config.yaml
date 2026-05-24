@@ -1,0 +1,15 @@
+name: "Supertonic TTS"
+description: "Lightning-fast on-device TTS via supertonic-3 ONNX — exposes /v1/tts on port 7788"
+version: "1.0.0"
+slug: "supertonic_tts"
+init: false
+arch:
+  - aarch64
+ports:
+  7788/tcp: 7788
+ports_description:
+  7788/tcp: "Supertonic TTS HTTP API"
+startup: services
+boot: auto
+options: {}
+schema: {}
